@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Netflix Inspired UI - Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <div class="logo">FlixBox</div>
+        <nav class="main-nav" id="mainNav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#tv" class="nav-link">TV Shows</a>
+          <a href="#movies" class="nav-link">Movies</a>
+          <a href="#new" class="nav-link">New &amp; Popular</a>
+          <a href="#mylist" class="nav-link" id="openMyList">My List</a>
+        </nav>
+        <div class="header-actions">
+          <div class="search-wrap">
+            <input id="searchInput" class="search-input" type="search" placeholder="Search movies..." aria-label="Search movies" />
+            <button id="searchBtn" class="icon-btn" title="Search">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="2" fill="none"></circle></svg>
+            </button>
+          </div>
+          <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+          <button class="icon-btn profile" title="Profile">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path><path d="M2 22a10 10 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 id="heroTitle">Demo Movie Title</h1>
+          <p id="heroDesc">Short cinematic description that teases the mood and storyline of the movie. This demo showcases the UI only.</p>
+          <div class="hero-meta">
+            <span class="chip" id="heroYear">2024</span>
+            <span class="chip" id="heroRating">PG-13</span>
+            <span class="chip" id="heroDuration">2h 12m</span>
+          </div>
+          <div class="hero-buttons">
+            <button class="btn btn-play" id="playBtn">Play</button>
+            <button class="btn btn-info" id="moreInfoBtn">More Info</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOVIE SECTIONS -->
+      <section class="rows" id="rows">
+        <!-- Sections will be injected by JS -->
+      </section>
+
+      <!-- NO RESULTS -->
+      <div id="noResults" class="no-results" hidden>No movies found.</div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="copyright">© 2026 FlixBox. This is a demo UI project.</div>
+    </footer>
+
+    <!-- PLAY MODAL -->
+    <div class="modal" id="playModal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" data-close>×</button>
+        <h2>Demo playback</h2>
+        <p>This is a UI-only project. Playback is not available.</p>
+      </div>
+    </div>
+
+    <!-- INFO MODAL -->
+    <div class="modal" id="infoModal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" data-close>×</button>
+        <h2 id="infoTitle">Movie Title</h2>
+        <p id="infoDesc">Movie description</p>
+        <div class="hero-meta" id="infoMeta"></div>
+      </div>
+    </div>
+
+    <!-- MY LIST PANEL -->
+    <div class="modal" id="myListModal" aria-hidden="true">
+      <div class="modal-content wide">
+        <button class="modal-close" data-close>×</button>
+        <h2>My List</h2>
+        <div id="myListContainer" class="list-grid"></div>
+        <p id="emptyList" class="muted">Your list is empty. Add movies with the "+ My List" button.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
